@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="100%" src="assets/header.svg" alt="Noah Aghedo — Artificial Intelligence, Data Science and Quantitative Economics" />
+  <img width="100%" src="header.svg" alt="Noah Aghedo — Artificial Intelligence, Data Science and Quantitative Economics" />
 </p>
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&pause=1500&color=0891B2&center=true&vCenter=true&width=650&lines=Artificial+Intelligence+Graduate+Student%3BData+Science+%26+Machine+Learning%3BEconometrics+%26+Quantitative+Economics%3BAI+%2F+ML+Engineering" alt="Artificial Intelligence, Data Science, Machine Learning and Econometrics" />
@@ -10,14 +10,14 @@
   <img src="https://img.shields.io/badge/Tampa-Florida-4338CA?style=flat-square" alt="Tampa Florida" />
 </p>
 
-## ![About Me](assets/about.svg)
+## ![About Me](about.svg)
 
 I am a Master of Science student in Artificial Intelligence at the University of South Florida, with a Bachelor of Science in Econometrics & Quantitative Economics. My academic background combines statistical modeling, quantitative analysis and machine learning.
 
 I am interested in applying data-driven methods and computational techniques to real-world problems, and I am seeking **Data Science and AI/ML Engineering internships**.
 
 
-## ![Technical Skills](assets/skills.svg)
+## ![Technical Skills](skills.svg)
 
 ### Programming Languages
 
@@ -55,7 +55,7 @@ I am interested in applying data-driven methods and computational techniques to 
 </p>
 
 
-## ![Featured Projects](assets/projects.svg)
+## ![Featured Projects](projects.svg)
 
 ### AI Search Algorithm Performance Analysis
 
@@ -78,7 +78,7 @@ Comparative implementation and evaluation of Depth-First Search (DFS) and A* sea
   <a href="https://github.com/noahaghedo/domino-puzzle-search-algorithms"><img src="https://img.shields.io/badge/View-Project-2563EB?style=flat-square&logo=github&logoColor=white" alt="View Project" /></a>
 </p>
 
-## ![Education](assets/education.svg)
+## ![Education](education.svg)
 
 ### University of South Florida
 
@@ -89,7 +89,7 @@ Expected graduation: December 2027
 Graduated: May 2025
 
 
-## ![Honors & Distinctions](assets/honors.svg)
+## ![Honors & Distinctions](honors.svg)
 
 <p align="center">
   <img src="https://img.shields.io/badge/Honor%20Society-Omicron%20Delta%20Epsilon-A16207?style=flat-square" alt="Honor Society Omicron Delta Epsilon" />
@@ -99,7 +99,7 @@ Graduated: May 2025
 - Omicron Delta Epsilon — Economics Honor Society
 - USF Green & Gold Presidential Scholar
 
-## ![Technical Interests](assets/interests.svg)
+## ![Technical Interests](interests.svg)
 
 <p align="center">
   <img src="https://img.shields.io/badge/Artificial%20Intelligence-2563EB?style=flat-square" alt="Artificial Intelligence " />
@@ -115,7 +115,7 @@ Graduated: May 2025
   <img src="https://img.shields.io/badge/Applied%20AI%20Engineering-164B8F?style=flat-square" alt="Applied AI Engineering " />
 </p>
 
-## ![Let's Connect](assets/connect.svg)
+## ![Let's Connect](connect.svg)
 
 I welcome opportunities to connect about internships, technical collaborations and projects in data science, artificial intelligence and machine learning.
 
@@ -123,4 +123,4 @@ I welcome opportunities to connect about internships, technical collaborations a
   <a href="https://www.linkedin.com/in/noahaghedo"><img src="https://img.shields.io/badge/Connect%20on-LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
 </p>
 
-<img width="100%" src="assets/footer.svg" alt="Noah Aghedo — AI, Data Science and Quantitative Economics" />
+<img width="100%" src="footer.svg" alt="Noah Aghedo — AI, Data Science and Quantitative Economics" />

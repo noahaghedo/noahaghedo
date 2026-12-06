@@ -78,6 +78,34 @@ Comparative implementation and evaluation of Depth-First Search (DFS) and A* sea
   <a href="https://github.com/noahaghedo/domino-puzzle-search-algorithms"><img src="https://img.shields.io/badge/View-Project-2563EB?style=flat-square&logo=github&logoColor=white" alt="View Project" /></a>
 </p>
 
+<br/>
+
+### Multi-Robot Localization with Particle Filtering
+
+**Python · Probabilistic AI · Monte Carlo Methods**
+
+Developed a particle filtering approach for localizing
+two robots using noisy and incomplete sensor observations,
+Gaussian likelihood models, and weighted resampling.
+
+<p>
+  <img src="https://img.shields.io/badge/Median_Error_Reduction-75.7%25-10B981?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Particles_Per_Robot-1000-8B5CF6?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Seeded_Trials-10-2563EB?style=for-the-badge"/>
+</p>
+
+- Implemented probabilistic particle weighting and resampling.
+- Approximated localization likelihoods using Monte Carlo sampling.
+- Evaluated performance across 200 experimental update steps.
+- Reduced pairwise likelihood calculations by 90% relative
+  to evaluating all particle pairs.
+
+<a href="https://github.com/noahaghedo/particle-filter-robot-localization">
+  <img src="https://img.shields.io/badge/View_Project-2563EB?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<br/>
+
 ## ![Education](education.svg)
 
 ### University of South Florida

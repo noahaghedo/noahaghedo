@@ -106,8 +106,6 @@ Gaussian likelihood models, and weighted resampling.
   </a>
 </p>
 
-<br/>
-
 ## ![Education](education.svg)
 
 ### University of South Florida

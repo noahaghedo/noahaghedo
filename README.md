@@ -78,6 +78,8 @@ Comparative implementation and evaluation of Depth-First Search (DFS) and A* sea
   <a href="https://github.com/noahaghedo/domino-puzzle-search-algorithms"><img src="https://img.shields.io/badge/View-Project-2563EB?style=flat&logo=github&logoColor=white" alt="View Project" /></a>
 </p>
 
+---
+
 ### Multi-Robot Localization with Particle Filtering
 
 **Python · Probabilistic AI · Monte Carlo Methods**

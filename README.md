@@ -104,6 +104,38 @@ Gaussian likelihood models, and weighted resampling.
   </a>
 </p>
 
+---
+
+### Face Image Classification: LDA vs. SVM
+
+**Python · Machine Learning · Computer Vision**
+
+Comparative analysis of Linear Discriminant Analysis
+and Support Vector Machines using dimensionality
+reduction, hyperparameter optimization, and stratified
+cross-validation.
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Test%20accuracy-94%25-047857?style=flat"/>
+  <img src="https://img.shields.io/badge/Macro%20F1-93.9%25-2563EB?style=flat"/>
+  <img src="https://img.shields.io/badge/Fewer%20errors-36.8%25-7C3AED?style=flat"/>
+</p>
+
+- Implemented LDA, PCA-based Fisherfaces and SVM classifiers.
+- Optimized hyperparameters using five-fold stratified
+  cross-validation.
+- Reduced feature dimensionality from 4,096 to 80
+  principal components.
+- Achieved 94% test accuracy across 40 subject classes.
+- Evaluated classification performance using macro F1
+  and confusion matrices.
+
+<p align="center">
+  <a href="https://github.com/noahaghedo/lda-svm-face-classification">
+    <img src="https://img.shields.io/badge/View-Project-2563EB?style=flat&logo=github&logoColor=white"/>
+  </a>
+</p>
+
 ## ![Education](education.svg)
 
 ### University of South Florida
